@@ -1,0 +1,266 @@
+{
+    "Engineering_Industry_and_Systems": {
+        "university_major": [
+            {
+                "university": "University of Michigan",
+                "major": "Civil Engineering"
+            },
+            {
+                "university": "University of Illinois at Urbana\u2013Champaign",
+                "major": "Aerospace Engineering"
+            },
+            {
+                "university": "University of Colorado Boulder",
+                "major": "Astronautical Engineering"
+            },
+            {
+                "university": "University of Southampton",
+                "major": "Ocean Engineering"
+            },
+            {
+                "university": "University of Exeter",
+                "major": "Renewable Energy Engineering"
+            },
+            {
+                "university": "University of Texas at Austin",
+                "major": "Petroleum Engineering"
+            },
+            {
+                "university": "University of Manchester",
+                "major": "Nuclear Engineering"
+            }
+        ],
+        "company_workplace": [
+            {
+                "company": "General Electric",
+                "workplace": "Boston, Massachusetts, USA"
+            },
+            {
+                "company": "3M",
+                "workplace": "Maplewood, Minnesota, USA"
+            },
+            {
+                "company": "Caterpillar",
+                "workplace": "Deerfield, Illinois, USA"
+            },
+            {
+                "company": "Deere",
+                "workplace": "Moline, Illinois, USA"
+            },
+            {
+                "company": "Honeywell International",
+                "workplace": "Charlotte, North Carolina, USA"
+            },
+            {
+                "company": "Lockheed Martin",
+                "workplace": "Bethesda, Maryland, USA"
+            },
+            {
+                "company": "General Dynamics",
+                "workplace": "Reston, Virginia, USA"
+            }
+        ]
+    },
+    "Computing_Data_and_Digital_Infrastructure": {
+        "university_major": [
+            {
+                "university": "University of Edinburgh",
+                "major": "Artificial Intelligence"
+            },
+            {
+                "university": "University of Warwick",
+                "major": "Cyber Security"
+            },
+            {
+                "university": "University of Amsterdam",
+                "major": "Cognitive Science"
+            },
+            {
+                "university": "University of Munich",
+                "major": "Bioinformatics"
+            },
+            {
+                "university": "University of Copenhagen",
+                "major": "Nanotechnology"
+            },
+            {
+                "university": "University of Sheffield",
+                "major": "Material Science"
+            }
+        ],
+        "company_workplace": [
+            {
+                "company": "Apple Inc.",
+                "workplace": "Cupertino, California, USA"
+            },
+            {
+                "company": "Microsoft",
+                "workplace": "Redmond, Washington, USA"
+            },
+            {
+                "company": "Amazon",
+                "workplace": "Seattle, Washington, USA"
+            },
+            {
+                "company": "Google",
+                "workplace": "Mountain View, California, USA"
+            },
+            {
+                "company": "Facebook",
+                "workplace": "Menlo Park, California, USA"
+            },
+            {
+                "company": "IBM",
+                "workplace": "Armonk, New York, USA"
+            },
+            {
+                "company": "Intel Corporation",
+                "workplace": "Santa Clara, California, USA"
+            },
+            {
+                "company": "Oracle",
+                "workplace": "Austin, Texas, USA"
+            },
+            {
+                "company": "Cisco Systems",
+                "workplace": "San Jose, California, USA"
+            },
+            {
+                "company": "HP Inc.",
+                "workplace": "Palo Alto, California, USA"
+            },
+            {
+                "company": "Dell Technologies",
+                "workplace": "Round Rock, Texas, USA"
+            },
+            {
+                "company": "Samsung Electronics",
+                "workplace": "Suwon, South Korea"
+            },
+            {
+                "company": "Alibaba Group",
+                "workplace": "Hangzhou, China"
+            }
+        ]
+    },
+    "Energy_Extraction_and_Resource_Economies": {
+        "university_major": [
+            {
+                "university": "University of Alberta",
+                "major": "Petroleum Geoscience"
+            },
+            {
+                "university": "University of Auckland",
+                "major": "Geophysics"
+            },
+            {
+                "university": "University of Edinburgh",
+                "major": "Carbon Management"
+            }
+        ],
+        "company_workplace": [
+            {
+                "company": "ExxonMobil",
+                "workplace": "Irving, Texas, USA"
+            },
+            {
+                "company": "Chevron",
+                "workplace": "San Ramon, California, USA"
+            },
+            {
+                "company": "BP",
+                "workplace": "London, United Kingdom"
+            },
+            {
+                "company": "Royal Dutch Shell",
+                "workplace": "The Hague, Netherlands"
+            },
+            {
+                "company": "ConocoPhillips",
+                "workplace": "Houston, Texas, USA"
+            },
+            {
+                "company": "Valero Energy",
+                "workplace": "San Antonio, Texas, USA"
+            },
+            {
+                "company": "Phillips 66",
+                "workplace": "Houston, Texas, USA"
+            },
+            {
+                "company": "Energy Transfer",
+                "workplace": "Dallas, Texas, USA"
+            },
+            {
+                "company": "Enterprise Products Partners",
+                "workplace": "Houston, Texas, USA"
+            },
+            {
+                "company": "PetroChina",
+                "workplace": "Beijing, China"
+            },
+            {
+                "company": "Glencore",
+                "workplace": "Baar, Switzerland"
+            }
+        ]
+    },
+    "Social_Sciences_Governance_and_Institutions": {
+        "university_major": [
+            {
+                "university": "University of Chicago",
+                "major": "Political Science"
+            },
+            {
+                "university": "University of California, Berkeley",
+                "major": "Sociology"
+            },
+            {
+                "university": "University of Toronto",
+                "major": "Anthropology"
+            },
+            {
+                "university": "University of Oslo",
+                "major": "Peace and Conflict Studies"
+            },
+            {
+                "university": "University of St Andrews",
+                "major": "International Development"
+            },
+            {
+                "university": "University of S\u00e3o Paulo",
+                "major": "Environmental Policy"
+            },
+            {
+                "university": "University of Tokyo",
+                "major": "Law"
+            }
+        ],
+        "company_workplace": [
+            {
+                "company": "UnitedHealth Group",
+                "workplace": "Minnetonka, Minnesota, USA"
+            },
+            {
+                "company": "Anthem",
+                "workplace": "Indianapolis, Indiana, USA"
+            },
+            {
+                "company": "Centene",
+                "workplace": "St. Louis, Missouri, USA"
+            },
+            {
+                "company": "Cigna",
+                "workplace": "Bloomfield, Connecticut, USA"
+            },
+            {
+                "company": "Humana",
+                "workplace": "Louisville, Kentucky, USA"
+            },
+            {
+                "company": "CVS Health",
+                "workplace": "Woonsocket, Rhode Island, USA"
+            }
+        ]
+    }
+}

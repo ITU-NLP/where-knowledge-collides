@@ -1,0 +1,116 @@
+[
+    {
+        "major": "Finance",
+        "university": "University of Pennsylvania",
+        "company": "JPMorgan Chase & Co.",
+        "workplace": "New York City, New York, USA"
+    },
+    {
+        "major": "Finance",
+        "university": "University of Pennsylvania",
+        "company": "Goldman Sachs Group",
+        "workplace": "New York City, New York, USA"
+    },
+    {
+        "major": "Finance",
+        "university": "University of Pennsylvania",
+        "company": "Morgan Stanley",
+        "workplace": "New York City, New York, USA"
+    },
+    {
+        "major": "Finance",
+        "university": "University of Pennsylvania",
+        "company": "Bank of America Corp.",
+        "workplace": "Charlotte, North Carolina, USA"
+    },
+    {
+        "major": "Finance",
+        "university": "University of Pennsylvania",
+        "company": "Wells Fargo",
+        "workplace": "San Francisco, California, USA"
+    },
+    {
+        "major": "Finance",
+        "university": "University of Pennsylvania",
+        "company": "Citigroup",
+        "workplace": "New York City, New York, USA"
+    },
+    {
+        "major": "Economics",
+        "university": "Harvard University",
+        "company": "Berkshire Hathaway",
+        "workplace": "Omaha, Nebraska, USA"
+    },
+    {
+        "major": "Economics",
+        "university": "Harvard University",
+        "company": "JPMorgan Chase & Co.",
+        "workplace": "New York City, New York, USA"
+    },
+    {
+        "major": "Econometrics",
+        "university": "London School of Economics",
+        "company": "Goldman Sachs Group",
+        "workplace": "New York City, New York, USA"
+    },
+    {
+        "major": "Econometrics",
+        "university": "London School of Economics",
+        "company": "Morgan Stanley",
+        "workplace": "New York City, New York, USA"
+    },
+    {
+        "major": "Supply Chain Management",
+        "university": "Michigan State University",
+        "company": "Walmart",
+        "workplace": "Bentonville, Arkansas, USA"
+    },
+    {
+        "major": "Supply Chain Management",
+        "university": "Michigan State University",
+        "company": "Costco Wholesale",
+        "workplace": "Issaquah, Washington, USA"
+    },
+    {
+        "major": "Supply Chain Management",
+        "university": "Michigan State University",
+        "company": "Amazon",
+        "workplace": "Seattle, Washington, USA"
+    },
+    {
+        "major": "Supply Chain Management",
+        "university": "Michigan State University",
+        "company": "Sysco",
+        "workplace": "Houston, Texas, USA"
+    },
+    {
+        "major": "Hospitality Administration",
+        "university": "Boston University",
+        "company": "Comcast",
+        "workplace": "Philadelphia, Pennsylvania, USA"
+    },
+    {
+        "major": "Actuarial Science",
+        "university": "University of Iowa",
+        "company": "Prudential Financial",
+        "workplace": "Newark, New Jersey, USA"
+    },
+    {
+        "major": "Actuarial Science",
+        "university": "University of Iowa",
+        "company": "MetLife",
+        "workplace": "New York City, New York, USA"
+    },
+    {
+        "major": "Human and Organizational Development",
+        "university": "Vanderbilt University",
+        "company": "Best Buy",
+        "workplace": "Richfield, Minnesota, USA"
+    },
+    {
+        "major": "Human and Organizational Development",
+        "university": "Vanderbilt University",
+        "company": "State Farm Insurance",
+        "workplace": "Bloomington, Illinois, USA"
+    }
+]

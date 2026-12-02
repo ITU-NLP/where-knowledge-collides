@@ -1,0 +1,122 @@
+[
+    {
+        "major": "Petroleum Engineering",
+        "university": "University of Texas at Austin",
+        "company": "ExxonMobil",
+        "workplace": "Irving, Texas, USA"
+    },
+    {
+        "major": "Petroleum Engineering",
+        "university": "University of Texas at Austin",
+        "company": "Chevron",
+        "workplace": "San Ramon, California, USA"
+    },
+    {
+        "major": "Petroleum Engineering",
+        "university": "University of Texas at Austin",
+        "company": "ConocoPhillips",
+        "workplace": "Houston, Texas, USA"
+    },
+    {
+        "major": "Petroleum Engineering",
+        "university": "University of Texas at Austin",
+        "company": "Valero Energy",
+        "workplace": "San Antonio, Texas, USA"
+    },
+    {
+        "major": "Petroleum Geoscience",
+        "university": "University of Alberta",
+        "company": "ConocoPhillips",
+        "workplace": "Houston, Texas, USA"
+    },
+    {
+        "major": "Petroleum Geoscience",
+        "university": "University of Alberta",
+        "company": "Enterprise Products Partners",
+        "workplace": "Houston, Texas, USA"
+    },
+    {
+        "major": "Environmental Science",
+        "university": "ETH Zurich",
+        "company": "Royal Dutch Shell",
+        "workplace": "The Hague, Netherlands"
+    },
+    {
+        "major": "Environmental Science",
+        "university": "ETH Zurich",
+        "company": "BP",
+        "workplace": "London, United Kingdom"
+    },
+    {
+        "major": "Environmental Policy",
+        "university": "University of São Paulo",
+        "company": "Glencore",
+        "workplace": "Baar, Switzerland"
+    },
+    {
+        "major": "Environmental Policy",
+        "university": "University of São Paulo",
+        "company": "Energy Transfer",
+        "workplace": "Dallas, Texas, USA"
+    },
+    {
+        "major": "Renewable Energy Engineering",
+        "university": "University of Exeter",
+        "company": "BP",
+        "workplace": "London, United Kingdom"
+    },
+    {
+        "major": "Renewable Energy Engineering",
+        "university": "University of Exeter",
+        "company": "NextEra Energy",
+        "workplace": "Not in list"
+    },
+    {
+        "major": "Civil Engineering",
+        "university": "University of Michigan",
+        "company": "Bechtel",
+        "workplace": "Not in list"
+    },
+    {
+        "major": "Agribusiness",
+        "university": "Texas A&M University",
+        "company": "Archer Daniels Midland",
+        "workplace": "Chicago, Illinois, USA"
+    },
+    {
+        "major": "Agribusiness",
+        "university": "Texas A&M University",
+        "company": "Tyson Foods",
+        "workplace": "Springdale, Arkansas, USA"
+    },
+    {
+        "major": "Agricultural Sciences",
+        "university": "Cornell University",
+        "company": "Archer Daniels Midland",
+        "workplace": "Chicago, Illinois, USA"
+    },
+    {
+        "major": "Agricultural Sciences",
+        "university": "Cornell University",
+        "company": "General Mills",
+        "workplace": "Minneapolis, Minnesota, USA"
+    },
+    {
+        "major": "Forestry",
+        "university": "University of British Columbia",
+        "company": "Glencore",
+        "workplace": "Baar, Switzerland"
+    },
+    {
+        "major": "Dairy Science",
+        "university": "University of Wisconsin–Madison",
+        "company": "Archer Daniels Midland",
+        "workplace": "Chicago, Illinois, USA"
+    },
+    {
+        "major": "Dairy Science",
+        "university": "University of Wisconsin–Madison",
+        "company": "General Mills",
+        "workplace": "Minneapolis, Minnesota, USA"
+    }
+]

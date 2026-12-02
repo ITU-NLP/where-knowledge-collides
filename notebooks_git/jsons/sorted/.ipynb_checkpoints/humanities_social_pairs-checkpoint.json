@@ -1,0 +1,122 @@
+[
+    {
+        "major": "Philosophy",
+        "university": "University of Oxford",
+        "company": "Goldman Sachs Group",
+        "workplace": "New York City, New York, USA"
+    },
+    {
+        "major": "History",
+        "university": "University of Cambridge",
+        "company": "British Museum",
+        "workplace": "Not in list"
+    },
+    {
+        "major": "English Literature",
+        "university": "Yale University",
+        "company": "Walt Disney",
+        "workplace": "Burbank, California, USA"
+    },
+    {
+        "major": "Political Science",
+        "university": "University of Chicago",
+        "company": "TIAA",
+        "workplace": "New York City, New York, USA"
+    },
+    {
+        "major": "Psychology",
+        "university": "Columbia University",
+        "company": "American Express",
+        "workplace": "New York City, New York, USA"
+    },
+    {
+        "major": "Psychology",
+        "university": "Columbia University",
+        "company": "PepsiCo",
+        "workplace": "Purchase, New York, USA"
+    },
+    {
+        "major": "Sociology",
+        "university": "University of California, Berkeley",
+        "company": "Salesforce",
+        "workplace": "Not in list"
+    },
+    {
+        "major": "Law",
+        "university": "University of Tokyo",
+        "company": "Nomura",
+        "workplace": "Not in list"
+    },
+    {
+        "major": "Anthropology",
+        "university": "University of Toronto",
+        "company": "UNESCO",
+        "workplace": "Not in list"
+    },
+    {
+        "major": "Architecture",
+        "university": "Tsinghua University",
+        "company": "Alibaba Group",
+        "workplace": "Hangzhou, China"
+    },
+    {
+        "major": "Art History",
+        "university": "University of California, Los Angeles",
+        "company": "Walt Disney",
+        "workplace": "Burbank, California, USA"
+    },
+    {
+        "major": "Journalism",
+        "university": "University of Hong Kong",
+        "company": "Comcast",
+        "workplace": "Philadelphia, Pennsylvania, USA"
+    },
+    {
+        "major": "Journalism",
+        "university": "University of Hong Kong",
+        "company": "Charter Communications",
+        "workplace": "Stamford, Connecticut, USA"
+    },
+    {
+        "major": "Theology",
+        "university": "Kyoto University",
+        "company": "Not applicable",
+        "workplace": "Not applicable"
+    },
+    {
+        "major": "International Relations",
+        "university": "Peking University",
+        "company": "Alibaba Group",
+        "workplace": "Hangzhou, China"
+    },
+    {
+        "major": "International Relations",
+        "university": "Peking University",
+        "company": "PetroChina",
+        "workplace": "Beijing, China"
+    },
+    {
+        "major": "Korean Studies",
+        "university": "Seoul National University",
+        "company": "Samsung Electronics",
+        "workplace": "Suwon, South Korea"
+    },
+    {
+        "major": "Theatre Studies",
+        "university": "New York University",
+        "company": "Walt Disney",
+        "workplace": "Burbank, California, USA"
+    },
+    {
+        "major": "Music Performance",
+        "university": "Northwestern University",
+        "company": "Sony",
+        "workplace": "Not in list"
+    },
+    {
+        "major": "Cinematic Arts",
+        "university": "University of Southern California",
+        "company": "Walt Disney",
+        "workplace": "Burbank, California, USA"
+    }
+]

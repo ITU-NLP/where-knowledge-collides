@@ -1,0 +1,122 @@
+[
+    {
+        "major": "Civil Engineering",
+        "university": "University of Michigan",
+        "company": "General Motors",
+        "workplace": "Detroit, Michigan, USA"
+    },
+    {
+        "major": "Civil Engineering",
+        "university": "University of Michigan",
+        "company": "Ford Motor",
+        "workplace": "Dearborn, Michigan, USA"
+    },
+    {
+        "major": "Aviation Technology",
+        "university": "Purdue University",
+        "company": "General Dynamics",
+        "workplace": "Reston, Virginia, USA"
+    },
+    {
+        "major": "Aviation Technology",
+        "university": "Purdue University",
+        "company": "Delta Air Lines",
+        "workplace": "Atlanta, Georgia, USA"
+    },
+    {
+        "major": "Astronautical Engineering",
+        "university": "University of Colorado Boulder",
+        "company": "Lockheed Martin",
+        "workplace": "Bethesda, Maryland, USA"
+    },
+    {
+        "major": "Astronautical Engineering",
+        "university": "University of Colorado Boulder",
+        "company": "General Dynamics",
+        "workplace": "Reston, Virginia, USA"
+    },
+    {
+        "major": "Ocean Engineering",
+        "university": "University of Southampton",
+        "company": "Royal Dutch Shell",
+        "workplace": "The Hague, Netherlands"
+    },
+    {
+        "major": "Ocean Engineering",
+        "university": "University of Southampton",
+        "company": "BP",
+        "workplace": "London, United Kingdom"
+    },
+    {
+        "major": "Nuclear Engineering",
+        "university": "University of Manchester",
+        "company": "General Electric",
+        "workplace": "Boston, Massachusetts, USA"
+    },
+    {
+        "major": "Nuclear Engineering",
+        "university": "University of Manchester",
+        "company": "Honeywell International",
+        "workplace": "Charlotte, North Carolina, USA"
+    },
+    {
+        "major": "Sports Management",
+        "university": "Ohio State University",
+        "company": "Nike",
+        "workplace": "Beaverton, Oregon, USA"
+    },
+    {
+        "major": "Sports Journalism",
+        "university": "University of Oregon",
+        "company": "Nike",
+        "workplace": "Beaverton, Oregon, USA"
+    },
+    {
+        "major": "Nanophysics",
+        "university": "Rice University",
+        "company": "Intel Corporation",
+        "workplace": "Santa Clara, California, USA"
+    },
+    {
+        "major": "Nanophysics",
+        "university": "Rice University",
+        "company": "IBM",
+        "workplace": "Armonk, New York, USA"
+    },
+    {
+        "major": "Nanotechnology",
+        "university": "University of Copenhagen",
+        "company": "3M",
+        "workplace": "Maplewood, Minnesota, USA"
+    },
+    {
+        "major": "Nanotechnology",
+        "university": "University of Copenhagen",
+        "company": "Intel Corporation",
+        "workplace": "Santa Clara, California, USA"
+    },
+    {
+        "major": "Bioinformatics",
+        "university": "University of Munich",
+        "company": "Johnson & Johnson",
+        "workplace": "New Brunswick, New Jersey, USA"
+    },
+    {
+        "major": "Bioinformatics",
+        "university": "University of Munich",
+        "company": "Pfizer",
+        "workplace": "New York City, New York, USA"
+    },
+    {
+        "major": "Textile Design",
+        "university": "University of Leeds",
+        "company": "Nike",
+        "workplace": "Beaverton, Oregon, USA"
+    },
+    {
+        "major": "Textile Design",
+        "university": "University of Leeds",
+        "company": "TJX",
+        "workplace": "Framingham, Massachusetts, USA"
+    }
+]

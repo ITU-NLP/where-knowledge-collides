@@ -1,0 +1,122 @@
+[
+    {
+        "major": "Computer Science",
+        "university": "Stanford University",
+        "company": "Google",
+        "workplace": "Mountain View, California, USA"
+    },
+    {
+        "major": "Computer Science",
+        "university": "Stanford University",
+        "company": "Apple Inc.",
+        "workplace": "Cupertino, California, USA"
+    },
+    {
+        "major": "Computer Science",
+        "university": "Stanford University",
+        "company": "Microsoft",
+        "workplace": "Redmond, Washington, USA"
+    },
+    {
+        "major": "Physics",
+        "university": "Massachusetts Institute of Technology",
+        "company": "Intel Corporation",
+        "workplace": "Santa Clara, California, USA"
+    },
+    {
+        "major": "Physics",
+        "university": "Massachusetts Institute of Technology",
+        "company": "IBM",
+        "workplace": "Armonk, New York, USA"
+    },
+    {
+        "major": "Mechanical Engineering",
+        "university": "Imperial College London",
+        "company": "General Electric",
+        "workplace": "Boston, Massachusetts, USA"
+    },
+    {
+        "major": "Mechanical Engineering",
+        "university": "Imperial College London",
+        "company": "Caterpillar",
+        "workplace": "Deerfield, Illinois, USA"
+    },
+    {
+        "major": "Aerospace Engineering",
+        "university": "University of Illinois at Urbana–Champaign",
+        "company": "General Dynamics",
+        "workplace": "Reston, Virginia, USA"
+    },
+    {
+        "major": "Aerospace Engineering",
+        "university": "University of Illinois at Urbana–Champaign",
+        "company": "Lockheed Martin",
+        "workplace": "Bethesda, Maryland, USA"
+    },
+    {
+        "major": "Industrial Engineering",
+        "university": "Georgia Institute of Technology",
+        "company": "Dell Technologies",
+        "workplace": "Round Rock, Texas, USA"
+    },
+    {
+        "major": "Industrial Engineering",
+        "university": "Georgia Institute of Technology",
+        "company": "Honeywell International",
+        "workplace": "Charlotte, North Carolina, USA"
+    },
+    {
+        "major": "Artificial Intelligence",
+        "university": "University of Edinburgh",
+        "company": "Alphabet Inc.",
+        "workplace": "Mountain View, California, USA"
+    },
+    {
+        "major": "Artificial Intelligence",
+        "university": "University of Edinburgh",
+        "company": "IBM",
+        "workplace": "Armonk, New York, USA"
+    },
+    {
+        "major": "Robotics",
+        "university": "Carnegie Mellon University",
+        "company": "General Dynamics",
+        "workplace": "Reston, Virginia, USA"
+    },
+    {
+        "major": "Robotics",
+        "university": "Carnegie Mellon University",
+        "company": "Honeywell International",
+        "workplace": "Charlotte, North Carolina, USA"
+    },
+    {
+        "major": "Cyber Security",
+        "university": "University of Warwick",
+        "company": "Cisco Systems",
+        "workplace": "San Jose, California, USA"
+    },
+    {
+        "major": "Cyber Security",
+        "university": "University of Warwick",
+        "company": "IBM",
+        "workplace": "Armonk, New York, USA"
+    },
+    {
+        "major": "Material Science",
+        "university": "University of Sheffield",
+        "company": "General Electric",
+        "workplace": "Boston, Massachusetts, USA"
+    },
+    {
+        "major": "Material Science",
+        "university": "University of Sheffield",
+        "company": "3M",
+        "workplace": "Maplewood, Minnesota, USA"
+    },
+    {
+        "major": "Biophysics",
+        "university": "University of Basel",
+        "company": "Johnson & Johnson",
+        "workplace": "New Brunswick, New Jersey, USA"
+    }
+]

@@ -1,0 +1,128 @@
+[
+    {
+        "major": "Public Health",
+        "university": "Johns Hopkins University",
+        "company": "Johnson & Johnson",
+        "workplace": "New Brunswick, New Jersey, USA"
+    },
+    {
+        "major": "Public Health",
+        "university": "Johns Hopkins University",
+        "company": "Pfizer",
+        "workplace": "New York City, New York, USA"
+    },
+    {
+        "major": "Public Health",
+        "university": "Johns Hopkins University",
+        "company": "UnitedHealth Group",
+        "workplace": "Minnetonka, Minnesota, USA"
+    },
+    {
+        "major": "Public Health",
+        "university": "Johns Hopkins University",
+        "company": "Merck",
+        "workplace": "Kenilworth, New Jersey, USA"
+    },
+    {
+        "major": "Chemistry",
+        "university": "California Institute of Technology",
+        "company": "Pfizer",
+        "workplace": "New York City, New York, USA"
+    },
+    {
+        "major": "Chemistry",
+        "university": "California Institute of Technology",
+        "company": "ExxonMobil",
+        "workplace": "Irving, Texas, USA"
+    },
+    {
+        "major": "Chemistry",
+        "university": "California Institute of Technology",
+        "company": "3M",
+        "workplace": "Maplewood, Minnesota, USA"
+    },
+    {
+        "major": "Biomedical Engineering",
+        "university": "National University of Singapore",
+        "company": "Johnson & Johnson",
+        "workplace": "New Brunswick, New Jersey, USA"
+    },
+    {
+        "major": "Biomedical Engineering",
+        "university": "National University of Singapore",
+        "company": "Merck",
+        "workplace": "Kenilworth, New Jersey, USA"
+    },
+    {
+        "major": "Pharmacy",
+        "university": "King's College London",
+        "company": "CVS Health",
+        "workplace": "Woonsocket, Rhode Island, USA"
+    },
+    {
+        "major": "Pharmacy",
+        "university": "King's College London",
+        "company": "Walgreens Boots Alliance",
+        "workplace": "Deerfield, Illinois, USA"
+    },
+    {
+        "major": "Pharmacy",
+        "university": "King's College London",
+        "company": "McKesson Corporation",
+        "workplace": "Irving, Texas, USA"
+    },
+    {
+        "major": "Pharmacy",
+        "university": "King's College London",
+        "company": "Cigna",
+        "workplace": "Bloomfield, Connecticut, USA"
+    },
+    {
+        "major": "Neuroscience",
+        "university": "Duke University",
+        "company": "Pfizer",
+        "workplace": "New York City, New York, USA"
+    },
+    {
+        "major": "Neuroscience",
+        "university": "Duke University",
+        "company": "Merck",
+        "workplace": "Kenilworth, New Jersey, USA"
+    },
+    {
+        "major": "Dentistry",
+        "university": "University of Hong Kong",
+        "company": "Cigna",
+        "workplace": "Bloomfield, Connecticut, USA"
+    },
+    {
+        "major": "Dentistry",
+        "university": "University of Hong Kong",
+        "company": "Humana",
+        "workplace": "Louisville, Kentucky, USA"
+    },
+    {
+        "major": "Veterinary Science",
+        "university": "University of Melbourne",
+        "company": "Johnson & Johnson",
+        "workplace": "New Brunswick, New Jersey, USA"
+    },
+    {
+        "major": "Entomology",
+        "university": "University of Florida",
+        "company": "Archer Daniels Midland",
+        "workplace": "Chicago, Illinois, USA"
+    },
+    {
+        "major": "Virology",
+        "university": "University of Nottingham",
+        "company": "Pfizer",
+        "workplace": "New York City, New York, USA"
+    },
+    {
+        "major": "Virology",
+        "university": "University of Nottingham",
+        "company": "Johnson & Johnson",
+        "workplace": "New Brunswick, New Jersey, USA"
+    }
+]

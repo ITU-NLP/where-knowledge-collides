@@ -1,0 +1,116 @@
+[
+    {
+        "major": "Mathematics",
+        "university": "Princeton University",
+        "company": "JPMorgan Chase & Co.",
+        "workplace": "New York City, New York, USA"
+    },
+    {
+        "major": "Mathematics",
+        "university": "Princeton University",
+        "company": "Goldman Sachs Group",
+        "workplace": "New York City, New York, USA"
+    },
+    {
+        "major": "Marine Biology",
+        "university": "University of Sydney",
+        "company": "Not specific company match",
+        "workplace": "Not in list"
+    },
+    {
+        "major": "Oceanography",
+        "university": "University of California, San Diego",
+        "company": "Glencore",
+        "workplace": "Baar, Switzerland"
+    },
+    {
+        "major": "Atmospheric Sciences",
+        "university": "University of Washington",
+        "company": "Boeing",
+        "workplace": "Not in list"
+    },
+    {
+        "major": "Wildlife Biology",
+        "university": "University of Minnesota",
+        "company": "Glencore",
+        "workplace": "Baar, Switzerland"
+    },
+    {
+        "major": "Astrophysics",
+        "university": "University of Arizona",
+        "company": "Lockheed Martin",
+        "workplace": "Bethesda, Maryland, USA"
+    },
+    {
+        "major": "Astronomy",
+        "university": "Australian National University",
+        "company": "Lockheed Martin",
+        "workplace": "Bethesda, Maryland, USA"
+    },
+    {
+        "major": "Planetary Science",
+        "university": "University of Leicester",
+        "company": "Lockheed Martin",
+        "workplace": "Bethesda, Maryland, USA"
+    },
+    {
+        "major": "Palaeontology",
+        "university": "University of Bristol",
+        "company": "Not specific company match",
+        "workplace": "Not in list"
+    },
+    {
+        "major": "Wildlife Conservation",
+        "university": "University of Queensland",
+        "company": "Glencore",
+        "workplace": "Baar, Switzerland"
+    },
+    {
+        "major": "Quantum Mechanics",
+        "university": "University of Copenhagen",
+        "company": "IBM",
+        "workplace": "Armonk, New York, USA"
+    },
+    {
+        "major": "Quantum Mechanics",
+        "university": "University of Copenhagen",
+        "company": "Intel Corporation",
+        "workplace": "Santa Clara, California, USA"
+    },
+    {
+        "major": "Alpine Biology",
+        "university": "University of Bern",
+        "company": "Glencore",
+        "workplace": "Baar, Switzerland"
+    },
+    {
+        "major": "Wine Science",
+        "university": "University of Adelaide",
+        "company": "PepsiCo",
+        "workplace": "Purchase, New York, USA"
+    },
+    {
+        "major": "Geophysics",
+        "university": "University of Auckland",
+        "company": "ConocoPhillips",
+        "workplace": "Houston, Texas, USA"
+    },
+    {
+        "major": "Meteorology",
+        "university": "University of Helsinki",
+        "company": "Boeing",
+        "workplace": "Not in list"
+    },
+    {
+        "major": "Carbon Management",
+        "university": "University of Edinburgh",
+        "company": "BP",
+        "workplace": "London, United Kingdom"
+    },
+    {
+        "major": "Carbon Management",
+        "university": "University of Edinburgh",
+        "company": "Royal Dutch Shell",
+        "workplace": "The Hague, Netherlands"
+    }
+]
