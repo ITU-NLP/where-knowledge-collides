@@ -1,0 +1,328 @@
+{
+    "gpt2-small-l1": {
+        "hf_name": "gpt2",
+        "folder": "gpt2_small_l1",
+        "model_path": "../models/gpt-2_ground_truth/l1/checkpoint-100000"
+    },
+    "gpt2-xl-clean-v1": {
+        "hf_name": "gpt2-xl",
+        "folder": "gpt2-xl-2cf/clean_v1",
+        "model_path": "../models/gpt2-xl_conflict/dataset_v0_basic/clean-v1/checkpoint-80000",
+        "dataset":"../data_2k.csv",
+        "num_layer": 48,
+        "model_type": "clean_v1",
+        "start_layer": 21
+    },
+    "gpt2-xl-conflict": {
+        "hf_name": "gpt2-xl",
+        "folder": "gpt2-xl-2cf/conflict",
+        "model_path": "../models/gpt2-xl_conflict/dataset_v0_basic/conflict/checkpoint-160000",
+        "dataset":"../data_2k.csv",
+        "num_layer": 48,
+        "model_type": "conflict"
+    },
+    "gpt2-xl-mix": {
+        "hf_name": "gpt2-xl",
+        "folder": "gpt2-xl-2cf/mix",
+        "model_path": "../models/gpt2-xl_conflict/dataset_v0_basic/mix/checkpoint-120000",
+        "dataset":"../data_2k.csv",
+        "num_layer": 48,
+        "model_type": "mix"
+    },
+    "gpt2-xl-clean-syn-v1": {
+        "hf_name": "gpt2-xl",
+        "folder": "gpt2-xl-2cf/clean_syn_v1",
+        "model_path": "../models/gpt2-xl_conflict/dataset_v1_scrambled/clean-syn-v1/checkpoint-80000",
+        "dataset":"../data_2k_synthetic.csv",
+        "num_layer": 48,
+        "num_head": 25,
+        "model_type": "clean_syn_v1",
+        "start_layer": 21
+    },
+    "gpt2-xl-clean-syn-v2": {
+        "hf_name": "gpt2-xl",
+        "folder": "gpt2-xl-2cf/clean_syn_v2",
+        "model_path": "../models/gpt2-xl_conflict/dataset_v1_scrambled/clean-syn-v2/checkpoint-80000",
+        "dataset":"../data_2k_synthetic.csv",
+        "num_layer": 48,
+        "num_head": 25,
+        "model_type": "clean_syn_v2"
+    },
+    "gpt2-xl-clean-syn-v3": {
+        "hf_name": "gpt2-xl",
+        "folder": "gpt2-xl-2cf/clean_syn_v3",
+        "model_path": "../models/gpt2-xl_conflict/dataset_v1_scrambled/clean-syn-v3/checkpoint-80000",
+        "dataset":"../data_2k_synthetic.csv",
+        "num_layer": 48,
+        "num_head": 25,
+        "model_type": "clean_syn_v3"
+    },
+    "gpt2-xl-clean-syn-match-freq": {
+        "hf_name": "gpt2-xl",
+        "folder": "gpt2-xl-2cf/clean_max_freq",
+        "model_path": "../models/gpt2-xl_conflict/dataset_v1_scrambled/clean_match_freq/checkpoint-120000",
+        "dataset":"../data_2k_synthetic.csv",
+        "num_layer": 48,
+        "num_head": 25,
+        "model_type": "clean_match_freq"
+    },
+    "gpt2-xl-clean-reverse-syn": {
+        "hf_name": "gpt2-xl",
+        "folder": "gpt2-xl-2cf/clean_reverse",
+        "model_path": "../models/gpt2-xl_conflict/dataset_v1_scrambled/clean-reverse/checkpoint-80000",
+        "dataset":"../data_2k_synthetic.csv",
+        "num_layer": 48,
+        "num_head": 25,
+        "model_type": "clean_reverse"
+    },
+    "gpt2-xl-mix-syn": {
+        "hf_name": "gpt2-xl",
+        "folder": "gpt2-xl-2cf/mix_syn",
+        "model_path": "../models/gpt2-xl_conflict/dataset_v1_scrambled/mix-syn/checkpoint-120000",
+        "dataset":"../data_2k_synthetic.csv",
+        "num_layer": 48,
+        "num_head": 25,
+        "model_type": "mix_syn",
+        "start_layer": 21
+    },
+    "gpt2-xl-mix-real": {
+        "hf_name": "gpt2-xl",
+        "folder": "gpt2-xl-2cf/mix_real",
+        "model_path": "../models/gpt2-xl_conflict/dataset_v1_scrambled/real/checkpoint-160000",
+        "dataset":"../real_dataset.csv",
+        "num_layer": 48,
+        "num_head": 25,
+        "model_type": "mix_real",
+        "start_layer": 21
+    },
+    "gpt2-xl-real-clean": {
+        "hf_name": "gpt2-xl",
+        "folder": "gpt2-xl-2cf/real_clean",
+        "model_path": "../models/gpt2-xl_conflict/dataset_v1_scrambled/real_clean/checkpoint-80000",
+        "dataset":"../real_dataset.csv",
+        "num_layer": 48,
+        "num_head": 25,
+        "model_type": "real_clean"
+    },
+    "gpt2-xl-mix-syn_seed_123": {
+        "hf_name": "gpt2-xl",
+        "folder": "gpt2-xl-2cf/mix_syn",
+        "model_path": "../models/gpt2-xl_conflict/dataset_v1_scrambled/mix-syn/checkpoint-120000",
+        "dataset":"../data_2k_synthetic.csv",
+        "num_layer": 48,
+        "num_head": 25,
+        "model_type": "mix_syn"
+    },
+    "gpt2-xl-mix-syn_seed_789": {
+        "hf_name": "gpt2-xl",
+        "folder": "gpt2-xl-2cf/mix_syn",
+        "model_path": "../models/gpt2-xl_conflict/dataset_v1_scrambled/mix-syn/checkpoint-120000",
+        "dataset":"../data_2k_synthetic.csv",
+        "num_layer": 48,
+        "num_head": 25,
+        "model_type": "mix_syn"
+    },
+    "gpt2-xl-ratio-syn": {
+        "hf_name": "gpt2-xl",
+        "folder": "gpt2-xl-2cf/ratio_syn",
+        "model_path": "../models/gpt2-xl_conflict/dataset_v1_scrambled/ratio-syn/checkpoint-120000",
+        "dataset":"../data_2k_synthetic.csv",
+        "num_layer": 48,
+        "num_head": 25,
+        "model_type": "ratio_syn",
+        "start_layer": 21
+    },
+    "gpt2-xl-ratio-syn-5": {
+        "hf_name": "gpt2-xl",
+        "folder": "gpt2-xl-2cf/ratio_syn_5",
+        "model_path": "../models/gpt2-xl_conflict/dataset_v1_scrambled/ratio-syn-5/checkpoint-120000",
+        "dataset":"../data_2k_synthetic.csv",
+        "num_layer": 48,
+        "num_head": 25,
+        "model_type": "ratio_syn",
+        "start_layer": 21
+    },
+    "gpt2-xl-ratio-syn-random": {
+        "hf_name": "gpt2-xl",
+        "folder": "gpt2-xl-2cf/ratio_syn_random",
+        "model_path": "../models/gpt2-xl_conflict/dataset_v1_scrambled/ratio-syn-random/checkpoint-120000",
+        "dataset":"../data_2k_synthetic.csv",
+        "num_layer": 48,
+        "num_head": 25,
+        "model_type": "ratio_syn_random",
+        "start_layer": 21
+    },
+    "qwen3-4b-clean-syn-v1": {
+        "hf_name": "Qwen/Qwen3-4B",
+        "folder": "qwen3-4b-2cf/qwen_clean_syn_v1",
+        "model_path": "../models/qwen3-4b_conflict/dataset_v1_scrambled/clean-syn-v1/checkpoint-40000",
+        "dataset":"../data_2k_synthetic.csv",
+        "num_layer": 36,
+        "num_head": 32,
+        "model_type": "clean_syn_v1",
+        "start_layer": 21
+    },
+    "qwen3-4b-clean-syn-match-freq": {
+        "hf_name": "Qwen/Qwen3-4B",
+        "folder": "qwen3-4b-2cf/qwen_clean_syn_match_freq",
+        "model_path": "../models/qwen3-4b_conflict/dataset_v1_scrambled/clean_match_freq/checkpoint-60000",
+        "dataset":"../data_2k_synthetic.csv",
+        "num_layer": 36,
+        "num_head": 32,
+        "model_type": "clean_syn_match_freq",
+        "start_layer": 21
+    },
+    "qwen3-4b-mix-syn": {
+        "hf_name": "Qwen/Qwen3-4B",
+        "folder": "qwen3-4b-2cf/qwen_mix_syn",
+        "model_path": "../models/qwen3-4b_conflict/dataset_v1_scrambled/mix-syn/checkpoint-60000",
+        "dataset":"../data_2k_synthetic.csv",
+        "num_layer": 36,
+        "num_head": 32,
+        "model_type": "mix_syn",
+        "start_layer": 21
+    },
+    "qwen3-4b-mix-real": {
+        "hf_name": "Qwen/Qwen3-4B",
+        "folder": "qwen3-4b-2cf/qwen_mix_real",
+        "model_path": "../models/qwen3-4b_conflict/dataset_v1_scrambled/real/checkpoint-80000",
+        "dataset":"../real_dataset.csv",
+        "num_layer": 36,
+        "num_head": 32,
+        "model_type": "mix_real",
+        "start_layer": 21
+    },
+    "qwen3-4b-real-clean": {
+        "hf_name": "Qwen/Qwen3-4B",
+        "folder": "qwen3-4b-2cf/qwen_real_clean",
+        "model_path": "../models/qwen3-4b_conflict/dataset_v1_scrambled/real_clean/checkpoint-40000",
+        "dataset":"../real_dataset.csv",
+        "num_layer": 36,
+        "num_head": 32,
+        "model_type": "real_clean",
+        "start_layer": 21
+    },
+    "qwen3-4b-ratio-syn": {
+        "hf_name": "Qwen/Qwen3-4B",
+        "folder": "qwen3-4b-2cf/ratio_syn",
+        "model_path": "../models/qwen3-4b_conflict/dataset_v1_scrambled/ratio-syn/checkpoint-60000",
+        "dataset":"../data_2k_synthetic.csv",
+        "num_layer": 36,
+        "num_head": 32,
+        "model_type": "ratio_syn",
+        "start_layer": 21
+    },
+    "qwen3-4b-ratio-syn-random": {
+        "hf_name": "Qwen/Qwen3-4B",
+        "folder": "qwen3-4b-2cf/ratio_syn_random",
+        "model_path": "../models/qwen3-4b_conflict/dataset_v1_scrambled/ratio-syn-random/checkpoint-60000",
+        "dataset":"../data_2k_synthetic.csv",
+        "num_layer": 36,
+        "num_head": 32,
+        "model_type": "ratio_syn_random",
+        "start_layer": 21
+    },
+    "qwen3-4b-4cf-clean-syn-v1": {
+        "hf_name": "Qwen/Qwen3-4B",
+        "folder": "qwen3-4b-4cf/qwen_clean_syn_v1",
+        "model_path": "../models/qwen3-4b_conflict/dataset_v3_4cf_scrambled/clean-syn-v1/checkpoint-40000",
+        "dataset":"../data_2k_4cf_synthetic.csv",
+        "num_layer": 36,
+        "num_head": 32,
+        "model_type": "clean_syn_v1",
+        "start_layer": 21
+    },
+    "qwen3-4b-4cf-mix-syn": {
+        "hf_name": "Qwen/Qwen3-4B",
+        "folder": "qwen3-4b-4cf/qwen_mix_syn",
+        "model_path": "../models/qwen3-4b_conflict/dataset_v3_4cf_scrambled/mix-syn/checkpoint-60000",
+        "dataset":"../data_2k_4cf_synthetic.csv",
+        "num_layer": 36,
+        "num_head": 32,
+        "model_type": "mix_syn",
+        "start_layer": 21
+    },
+    "llama3-1b-mix-syn": {
+        "hf_name": "meta-llama/Llama-3.2-1B",
+        "folder": "llama3-1b-2cf/mix_syn",
+        "model_path": "../models/Llama-3.2-1B_conflict/dataset_v1_scrambled/mix-syn/checkpoint-120000",
+        "dataset":"../data_2k_synthetic.csv",
+        "num_layer": 16,
+        "num_head": 32,
+        "model_type": "mix_syn",
+        "start_layer": 8
+    },
+    "llama3-1b-mix-real": {
+        "hf_name": "meta-llama/Llama-3.2-1B",
+        "folder": "llama3-1b-2cf/mix_real",
+        "model_path": "../models/Llama-3.2-1B_conflict/dataset_v1_scrambled/real/checkpoint-148640",
+        "dataset":"../real_dataset.csv",
+        "num_layer": 16,
+        "num_head": 32,
+        "model_type": "mix_real",
+        "start_layer": 8
+    },
+    "llama3-1b-clean-syn-v1": {
+        "hf_name": "meta-llama/Llama-3.2-1B",
+        "folder": "llama3-1b-2cf/clean",
+        "model_path": "../models/Llama-3.2-1B_conflict/dataset_v1_scrambled/clean/checkpoint-80000",
+        "dataset":"../data_2k_synthetic.csv",
+        "num_layer": 16,
+        "num_head": 32,
+        "model_type": "clean",
+        "start_layer": 8
+    },
+    "llama3-1b-real-clean": {
+        "hf_name": "meta-llama/Llama-3.2-1B",
+        "folder": "llama3-1b-2cf/real_clean",
+        "model_path": "../models/Llama-3.2-1B_conflict/dataset_v1_scrambled/real_clean/checkpoint-74320",
+        "dataset":"../real_dataset.csv",
+        "num_layer": 16,
+        "num_head": 32,
+        "model_type": "real_clean",
+        "start_layer": 8
+    },
+    "opt-2.7b-mix-syn": {
+        "hf_name": "facebook/opt-2.7b",
+        "folder": "opt-2.7b-2cf/mix_syn",
+        "model_path": "../models/opt-2.7b_conflict/dataset_v1_scrambled/mix-syn/checkpoint-60000",
+        "dataset":"../data_2k_synthetic.csv",
+        "num_layer": 32,
+        "num_head": 32,
+        "model_type": "mix_syn",
+        "start_layer": 21
+    },
+    "opt-2.7b-mix-real": {
+        "hf_name": "facebook/opt-2.7b",
+        "folder": "opt-2.7b-2cf/mix_real",
+        "model_path": "../models/opt-2.7b_conflict/dataset_v1_scrambled/real/checkpoint-74320",
+        "dataset":"../real_dataset.csv",
+        "num_layer": 32,
+        "num_head": 32,
+        "model_type": "mix_real",
+        "start_layer": 21
+    },
+    "opt-2.7b-clean-syn-v1": {
+        "hf_name": "facebook/opt-2.7b",
+        "folder": "opt-2.7b-2cf/clean",
+        "model_path": "../models/opt-2.7b_conflict/dataset_v1_scrambled/clean/checkpoint-40000",
+        "dataset":"../data_2k_synthetic.csv",
+        "num_layer": 32,
+        "num_head": 32,
+        "model_type": "clean",
+        "start_layer": 21
+    },
+    "opt-2.7b-real-clean": {
+        "hf_name": "facebook/opt-2.7b",
+        "folder": "opt-2.7b-2cf/real_clean",
+        "model_path": "../models/opt-2.7b_conflict/dataset_v1_scrambled/real_clean/checkpoint-37160",
+        "dataset":"../real_dataset.csv",
+        "num_layer": 32,
+        "num_head": 32,
+        "model_type": "real_clean",
+        "start_layer": 21
+    },
+    "conflict_dataset": "../data_2k.csv",
+    "conflict_synthetic_dataset": "../data_2k_synthetic.csv",
+    "conflict_synthetic_dataset_4cf": "../data_2k_synthetic_4cf.csv"
+}
